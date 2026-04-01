@@ -1,2 +1,2 @@
-# qr-qd
-Side projects for job search
+# exchange-scrapers
+exchange/broker upstreamer data
